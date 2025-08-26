@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Posts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Photo Posts</h1>
+        
+        <div class="post-form">
+            <input type="text" id="title" placeholder="Post Title">
+            <textarea id="description" placeholder="Post Description"></textarea>
+            <input type="file" id="imageInput" accept="image/*">
+            <button id="postBtn">Post</button>
+        </div>
+
+        <h2>Latest Posts</h2>
+        <div id="postsContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
